@@ -1,6 +1,6 @@
 // STEP 1
 
-class Cat {
+ class Cat {
     constructor(name) {
       this.name = name
     }
@@ -25,7 +25,7 @@ class Animal {
 }
 const myAnimal = new Animal()
 myAnimal.DidIt() 
-
+ 
 
 // STEP 4
 /*  class Animal {
@@ -103,7 +103,38 @@ console.log(myDog.speak())
 console.log(myCat.speak())  
  */
 // STEP 8
-
+// with help from notes 
+/* const Animal = function (init_type, init_breed, init_color, init_height, init_length) {
+    let type = init_type;
+    let breed = init_breed;
+    let color = init_color;
+    let height = init_height;
+    let length = init_length;
+    let checkType = function () {
+        if (type.toLowerCase() === 'dog') {
+            return 'dog';
+        } else {
+            return 'cat';
+        }
+    };
+    this.speak = function () {
+        return checkType();
+    };
+};
+const pet = new Animal('Dog', 'Boxer', 'Brown', 40, 60);
+console.log('The ' + pet.speak() + ' has made a noise!'); */
 
 // STEP 9
-
+// straight from cheat sheet 
+/* String.prototype.numWords = function (word) {
+    let haystack = [], total = 0, needle;
+    haystack = this.split(' ');
+    for (needle = 0; needle < haystack.length; needle++) {
+        if (haystack[needle].toLowerCase() === word.toLowerCase()) {
+            total += 1;
+        }
+    }
+    return total;
+};
+let message = 'Hickory, dickory, dock, The mouse ran up the clock. The clock struck one,The mouse ran down, Hickory, dickory, dock.';
+console.log(message.numWords('clock')); */
